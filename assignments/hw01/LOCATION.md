@@ -1,9 +1,9 @@
-# HW01 location
+# HW01 working location
 
-Reconstructed planning stub; no starter or contract has been released.
+Package: this directory (reconstructed 1.0.0; see README.md).
+Working repository: not yet selected; create at this unit's release trigger.
+Baseline/checkpoint/final commits: not yet learner evidence.
+Release manifest: create with tools/release.py at the current JIT trigger.
+Runtime evidence: see validation.md for authoring checks; those do not establish learner completion.
 
-Working repository: not created. Select at the linked JIT release row. Keep assignment code and transcripts private.
-
-Official brief: https://github.com/CMU-17-214/f2026/blob/3f5235eb6a9c652823cb21167846f978eea66c7e/assignments/hw1.md
-
-Release/preflight/evaluation prompts are linked from the Excel queue and prompts/INDEX.md. Record the actual repository path and baseline SHA here when that trigger is due.
+Original source: https://github.com/CMU-17-214/f2026/blob/3f5235eb6a9c652823cb21167846f978eea66c7e/assignments/hw1.md

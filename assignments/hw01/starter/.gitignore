@@ -1,0 +1,6 @@
+node_modules/
+server/data.sqlite*
+coverage/
+.env
+transcripts/*
+!transcripts/README.md

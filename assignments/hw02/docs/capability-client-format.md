@@ -1,0 +1,7 @@
+# Independent v1 capability replay
+
+At the HW2 checkpoint, an independent reviewer writes `capability-replay.json` against the frozen CAPABILITY.md and confirms it works on the accepted HW2 baseline. It is not a generic guessed implementation. Save `{"capabilities":["unseen","recent-activity"],"steps":[...]}`; each step has name, method (default GET), path, token, optional JSON body/headers, expected numeric status and `equals` (dot-path to expected value) or `nonempty` (dot-path array). Optional `save` maps variable names to response dot-paths. Strings substitute `${variable}`.
+
+At HW3 release the builder prepends core setup. Available variables: run (unique namespace), owner/reader (tokens), ownerId/readerId, channel, message (one owner post). Add scenario steps demonstrating BOTH frozen capabilities, including state changes needed by your chosen routes. Arrays use numeric dot-path indices; use exact expected values when the contract permits. Do not accept status alone as evidence of capability meaning.
+
+Run from the course root: `python assignments/hw03/tools/build_v1_client.py --capability-replay <frozen-file> --output <new-ta-client-directory>`. Run `node <ta-client-directory>/client.mjs --base <URL>`. The reviewer keeps a separate immutable copy and SHA256 hashes. Later learner changes cannot replace it. A bespoke client cannot be finalized until the learner has specified these two interfaces; the executable builder is ready now.

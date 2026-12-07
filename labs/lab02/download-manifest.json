@@ -1,0 +1,32 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 2: testing, testability, and auditing a generated suite",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab02.md",
+    "sourceBlob": "401ebae3eabfc8425335e3d4886168f4d64d2341",
+    "sha256": "1767fa0ea65ccf5d3dc513fa90f007832e5177e0c3750e28b3b71a6b27a6a0f4"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab02.git",
+    "commit": "69c15896a806b65d534dc427cd756151d35e3fd3",
+    "shallow": false,
+    "trackedFiles": 10,
+    "files": {
+      ".github/workflows/ci.yml": "329218c001b8477728adbebe80fcab76e7a015870ff229f5f02edc0c81aaf6ae",
+      ".gitignore": "36af3288a8208f9db9cc234c4fe67f55bf355315015b9c263c97054e2e779800",
+      "ARCHITECTURE.md": "6e3e487460fae034ca7f259acf92dbb9e8f615ad5b95410bf288d416391b3a81",
+      "README.md": "7897f3319f0a8a54f71022402bbd966fc058a71c8b64ce557c86abfcde6c7e42",
+      "SETUP.md": "9ac935379c08de67d9cf9a811ec5d4fd71268de9358b6908d98cb2c6f159b143",
+      "pom.xml": "1ec8bbed5ccee7b9bebdebc57cf7eac5b205c1490d73cd40e884ade5f751b556",
+      "src/main/java/edu/cmu/cs214/availability/AvailabilityCalculator.java": "38360765e35fe1774ae0a07e02af49b1acebcf5cb37dc6f4fd146d32430a889f",
+      "src/main/java/edu/cmu/cs214/availability/TimeInterval.java": "4e56e2198ac73df1361e2290a7f60c116bd559cec21d98e2e3591ec835bbf835",
+      "src/test/java/edu/cmu/cs214/availability/AvailabilityCalculatorTest.java": "5bd78495aeebb2db5ca0f8a5b9749adea7750c9ee6620979e7d5fc0b86b60a2a",
+      "src/test/java/edu/cmu/cs214/availability/AvailabilityProperties.java": "84b6e78ce1531fa86ca8711d173acd03cb2a1e371061755f57246792fe5fa172"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

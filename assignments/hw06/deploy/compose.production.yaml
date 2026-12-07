@@ -1,0 +1,32 @@
+# Adapt to YOUR complete v3 compose stack. Do not lose databases/queues/volumes.
+# This baseline assumes your image serves the frontend and API on port 3001.
+services:
+  api:
+    image: ${API_IMAGE:?Set immutable private GHCR image digest}
+    env_file: /opt/selfstudy/runtime.env
+    environment:
+      PORT: "3001"
+      BUILD_COMMIT: ${BUILD_COMMIT:?Set exact built commit}
+    expose: ["3001"]
+    restart: unless-stopped
+  gateway:
+    image: caddy:2.10.2-alpine
+    ports: ["80:80", "443:443"]
+    environment:
+      PUBLIC_HOSTNAME: ${PUBLIC_HOSTNAME:?Set DNS hostname pointing at this instance}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on: [api]
+    restart: unless-stopped
+  traffic:
+    profiles: [operating]
+    image: ${TRAFFIC_IMAGE:?Set immutable traffic image digest}
+    environment:
+      BASE_URL: http://api:3001
+      TRAFFIC_SECONDS: "12600"
+    restart: "no"
+volumes:
+  caddy-data:
+  caddy-config:

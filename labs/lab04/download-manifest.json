@@ -1,0 +1,35 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 4: baby AWS deploy",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab04.md",
+    "sourceBlob": "9d69470da5ad72f6e590aa2993e3cee6dd2b18b4",
+    "sha256": "e6408c597b1d81e595387a3b422bebfe38c980b67519230698282c26f2cb4bd1"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab04.git",
+    "commit": "a9d8e58b34f581787caa4faf5269cbc8a7040440",
+    "shallow": false,
+    "trackedFiles": 13,
+    "files": {
+      ".github/workflows/ci.yml": "efd68e12afec78eb7a7a8495fed241fa0ebece9ff9f7ff5de43bf2666d56ec39",
+      ".gitignore": "0859674042d3d92003fa2f647cdc1d95e205f81f60023e29caf0adb6662c0d78",
+      "DEPLOYMENT.md": "7daea5343df94c9301f54f73cd19dd967b4211c0ef4236d88d50a182eae08b49",
+      "Dockerfile": "51c056243a44a4def170f878f710132918e11f1e6f1c224721c94363c7c4d9a7",
+      "README.md": "2caaccf4c0bc13311500f5cf85640356da48874e5e29c53d97163b83bf4f7229",
+      "SETUP.md": "3819b4370b2a49ebc80f40ce614e23b04486c0e8b65773681b431e64e022c5c8",
+      "infra/params-healthy.json": "b8ba675d5eb41f384dfd6105936200f274a861715b36ab73f2ec5435e7c49425",
+      "infra/params-scenario2.json": "db30e9083988bd4e4089014ab9aa32b1b5167b45fba4b4dfa6f8a5fad6c1a655",
+      "infra/template.yaml": "2bafd12bfd96b8535e7dc26eae49cf50d1c148c9aa72097d133a6d60f79f4087",
+      "run.sh": "fccd15a74e614e64bbecc87321a35246a17e6aa897d22596b03b5610b7cf3983",
+      "service/pom.xml": "bbe640b364e4db60acece47771622201d22d4b07681adae04ab3a64a8dc473af",
+      "service/src/main/java/edu/cmu/cs214/lab04/ServiceMain.java": "019c610235807c6347dc4b5420f49dab7da68a99f0dc4337e30deb425b54402c",
+      "service/src/test/java/edu/cmu/cs214/lab04/ServiceMainTest.java": "40e4e68f17edc3349933d94916892787fa04e0463b6146e156bfcc5913ad3cf2"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

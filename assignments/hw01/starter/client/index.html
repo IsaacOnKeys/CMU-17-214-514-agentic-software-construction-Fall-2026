@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bad Slack — reconstructed starter</title>
+<style>body{font:16px system-ui;max-width:900px;margin:2rem auto;padding:1rem}input,button,select{font:inherit;margin:.25rem;padding:.4rem}li{margin:.5rem}#status{min-height:1.5rem;color:#853311}section{border-top:1px solid #ccc;padding:1rem 0}pre{white-space:pre-wrap}</style>
+<h1>Bad Slack</h1><p>Reconstructed exercise app. Use two browser profiles for two accounts.</p>
+<section><input id="name" placeholder="Name" aria-label="Name"><input id="password" type="password" placeholder="Password (8+ characters)" aria-label="Password"><button id="signup">Sign up</button><button id="login">Sign in</button><button id="logout">Sign out</button><span id="identity"></span></section>
+<p id="status" role="status"></p>
+<section><input id="channelName" placeholder="New channel" aria-label="New channel"><button id="create">Create</button><button id="refresh">Refresh channels</button><select id="channels" aria-label="Channel"></select><button id="join">Join</button><button id="open">Open history</button><button id="unread">Unread count</button><button id="read">Mark read</button></section>
+<section><ul id="messages"></ul><input id="text" placeholder="Message" aria-label="Message"><button id="send">Send</button></section>
+<script src="/socket.io/socket.io.js"></script><script type="module" src="/app.js"></script></html>

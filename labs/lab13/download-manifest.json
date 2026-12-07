@@ -1,0 +1,44 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 13: security triage",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab13.md",
+    "sourceBlob": "5ad5f5dccc81ac35637091a29f2f4b4d0eb441f2",
+    "sha256": "77120fc0e17e0ddc25fe9d7e9c354f6c38f039a0c5140681ec0417100c5792ee"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab13.git",
+    "commit": "1c9f4e38ed4d3b110c2acc50d20ed5a4b170fdc4",
+    "shallow": false,
+    "trackedFiles": 22,
+    "files": {
+      ".github/workflows/ci.yml": "71bad90485091ab8829c29c707f0bf304e6c58d29e5d8dce1b84e83a200f488a",
+      ".gitignore": "68ad9e13139dc1c09bd30fee8f9dc5f35f86f05b09b6fdbf68e1a9ac1fc145bd",
+      "README.md": "17efa348ff1a5fb41c779a9307d67f207a4d023fe20b7f8e3b528ab765890a81",
+      "SETUP.md": "62c536724f1923a6a1eb3485da0b9f18ba9244dce0ad36d11dddea44008a3fa6",
+      "pom.xml": "a950aa911f37b1e67dfd8bef333c3ea8eb49158636e5c813e1dd8480c67107e3",
+      "spotbugs-security.xml": "1a84a3aa4d6a995f28c0fdb264896d10d2add7aeb5db19dd53a8dc53556990a8",
+      "src/main/java/edu/cmu/cs214/walkup/Json.java": "313bbfaa51e7327ef18407c4a6ae309c3eedf802be7444155b1e73f27741f81f",
+      "src/main/java/edu/cmu/cs214/walkup/ServiceMain.java": "8008d51f17290ec3077e940b1a7607514ee1ed288776dcb08412246bd2b6dc00",
+      "src/main/java/edu/cmu/cs214/walkup/domain/Booking.java": "87ed4a8545b0cf2e67a28c5ad7de633517483d2a5e63cac045cf5d540914b93c",
+      "src/main/java/edu/cmu/cs214/walkup/domain/Room.java": "976f2fed627a43752be63b538018bb64dbdc63ee9bef41585691ae28bf295101",
+      "src/main/java/edu/cmu/cs214/walkup/domain/WaitlistEntry.java": "2f5205a1ebf3f98b92f045d68026a266457ab0626c81a31a8f597c8bdb8bce0e",
+      "src/main/java/edu/cmu/cs214/walkup/domain/WalkupRequest.java": "43cd6c3f11533fde60661a9bebbe114b1dfdde03c99da6fe7b0708b83e40f25c",
+      "src/main/java/edu/cmu/cs214/walkup/platform/PlatformClient.java": "1f1128b77bd3f24c4f61a94b9b49a43e8bfa4a1a9b63fca5b3cfb72df811cf63",
+      "src/main/java/edu/cmu/cs214/walkup/receipts/Receipts.java": "afeb8f5a1818636f37307bb4671923e109c8e47e79265366c9cec51007717a69",
+      "src/main/java/edu/cmu/cs214/walkup/service/WalkupResult.java": "2e0d96e2839f0aa0acf9bd1b9c73b17a3b4c2372094f15ab5bf9414079695f96",
+      "src/main/java/edu/cmu/cs214/walkup/service/WalkupService.java": "acb93237c4c5567b23fc211f4283d9c73de9aa22f414ada5f513b73b226af3ea",
+      "src/main/java/edu/cmu/cs214/walkup/store/InMemoryWalkupStore.java": "3eaf483ecd08d2c15df372202641c25d39ee447897eb836889e1c2ce53ae1a55",
+      "src/main/java/edu/cmu/cs214/walkup/traffic/TrafficRunner.java": "3b8079ab16a034a011fbbff1e78fb8474e153c7947275919019f889bcb37a310",
+      "src/test/java/edu/cmu/cs214/walkup/ServiceMainTest.java": "93f6fb7f1ebd777efdfd890a8d496a779a9597633ce68908bd330f39b45c05d6",
+      "src/test/java/edu/cmu/cs214/walkup/platform/PlatformClientTest.java": "f091ab6475700fdcd0f39d2ecd5a401c4bd66d1f8a1697e583653226e5a7525f",
+      "src/test/java/edu/cmu/cs214/walkup/receipts/ReceiptsTest.java": "601c9763b300ad23622ff7f50ab57763d03d2a31b1899aede6b84c777d3f8130",
+      "src/test/java/edu/cmu/cs214/walkup/service/WalkupServiceTest.java": "3cfddc3ca933d5682788b579b3a19859efeb41d0ec090ab586852e4a3fa41f53"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

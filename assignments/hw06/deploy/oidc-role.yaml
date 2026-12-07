@@ -1,0 +1,35 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Reconstructed least-scope GitHub deploy role for an existing HW6 instance
+Parameters:
+  OidcProviderArn: {Type: String, Description: Existing token.actions.githubusercontent.com OIDC provider ARN}
+  Repository: {Type: String, AllowedPattern: "[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+"}
+  InstanceId: {Type: String, AllowedPattern: "i-[a-f0-9]+"}
+Resources:
+  DeployRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: {Federated: !Ref OidcProviderArn}
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: !Sub repo:${Repository}:environment:hw06
+      Policies:
+        - PolicyName: OnlyThisManagedInstance
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: ssm:SendCommand
+                Resource:
+                  - !Sub arn:${AWS::Partition}:ec2:${AWS::Region}:${AWS::AccountId}:instance/${InstanceId}
+                  - !Sub arn:${AWS::Partition}:ssm:${AWS::Region}::document/AWS-RunShellScript
+              - Effect: Allow
+                Action: ssm:GetCommandInvocation
+                Resource: "*"
+Outputs:
+  DeployRoleArn: {Value: !GetAtt DeployRole.Arn}

@@ -1,0 +1,7 @@
+# HW4 assessor controls
+
+Use tools/evaluate.py to materialize the clean exact-tag tree from an immutable learner commit. Copy ReconstructedXmlFileAcceptanceTest.java to core/src/test/java/hudson/ in that DISPOSABLE tree, then run the documented full core and functional slice. The private added tests cover a limited raw-file/persistence boundary; the original suite and refactor-specific independent checks remain essential. No Java runtime pass is claimed until these actually run on JDK21/25.
+
+controls.py applies one correct structural variation or one deliberate raw-write defect to a disposable tree. Calibrate them on the original snapshot, preserve logs, and compare the learner's new test results. A mutation that already fails the original suite is useful regression calibration but earns no evidence for the brief's harder surviving-mutation criterion. The assessor must choose additional mutations in the actual proposed refactor's code that survive the original core/functional suites, and then show the learner tests detect them. This choice cannot be finalized before the learner selects the refactor; do not assert all possible student refactors are covered by the fixed examples.
+
+Review archaeology citations at historical revisions, word limits, external callers, scope and commit order. Never silently narrow the allowlist or change behavior to get a green suite. Grade defense correctness with a real unassisted explanation. The tools do not recover CMU's staff variants.

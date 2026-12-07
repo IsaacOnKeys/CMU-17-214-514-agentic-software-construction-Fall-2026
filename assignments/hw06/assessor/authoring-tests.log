@@ -1,0 +1,22 @@
+test_rejected_mutation_no_effect_and_auth_precedence (__main__.CoreControls.test_rejected_mutation_no_effect_and_auth_precedence) ... ok
+test_restart_preserves_session_and_messages (__main__.CoreControls.test_restart_preserves_session_and_messages) ... ok
+test_v1_correct_and_each_broken_control (__main__.CoreControls.test_v1_correct_and_each_broken_control) ... ok
+test_v2_correct_and_new_mutations (__main__.CoreControls.test_v2_correct_and_new_mutations) ... ok
+test_all_notification_controls (__main__.DistributedControls.test_all_notification_controls) ... ok
+test_pending_dm_recovers_after_service_outage (__main__.DistributedControls.test_pending_dm_recovers_after_service_outage) ... ok
+test_clean_copy_scope_boundaries (__main__.MaterialTools.test_clean_copy_scope_boundaries) ... ok
+test_generated_v1_client_transport_and_assertions (__main__.MaterialTools.test_generated_v1_client_transport_and_assertions) ... ok
+test_health_wait_rejects_wrong_commit (__main__.MaterialTools.test_health_wait_rejects_wrong_commit) ... ok
+test_release_freezes_committed_policies_and_refuses_overwrite (__main__.MaterialTools.test_release_freezes_committed_policies_and_refuses_overwrite) ... ok
+test_scaling_comparator_rejects_short_or_non_scaling_trials (__main__.MaterialTools.test_scaling_comparator_rejects_short_or_non_scaling_trials) ... ok
+test_short_load_and_traffic_smokes_are_ineligible_for_acceptance (__main__.MaterialTools.test_short_load_and_traffic_smokes_are_ineligible_for_acceptance) ... ok
+test_bad_payload_is_rejected (__main__.NotificationProtocol.test_bad_payload_is_rejected) ... ok
+test_error_fault_records_failure_without_acceptance (__main__.NotificationProtocol.test_error_fault_records_failure_without_acceptance) ... ok
+test_idempotence_conflict_quota_and_restart (__main__.NotificationProtocol.test_idempotence_conflict_quota_and_restart) ... ok
+test_latency_delivers_after_delay_and_retries_deduplicate (__main__.NotificationProtocol.test_latency_delivers_after_delay_and_retries_deduplicate) ... ok
+test_silent_fault_and_keyed_observation (__main__.NotificationProtocol.test_silent_fault_and_keyed_observation) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 23.720s
+
+OK

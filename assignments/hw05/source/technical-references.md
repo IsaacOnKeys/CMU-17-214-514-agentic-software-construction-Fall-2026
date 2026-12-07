@@ -1,0 +1,3 @@
+# Proxy and service references
+
+The proxy, local service and fixed load are reconstructed replacements for inaccessible assignment files. The [NGINX upstream module](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#resolve) documents multiple addresses, shared upstream zones and DNS resolve; resolve is available without a commercial subscription in the selected NGINX 1.28 image. [Compose networking](https://docs.docker.com/compose/how-tos/networking/) documents service discovery and scaling without fixed container names. Runtime distribution still requires measured X-Upstream evidence; syntax/configuration checks alone cannot prove it.

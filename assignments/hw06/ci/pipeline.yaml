@@ -1,0 +1,57 @@
+# Copy into .github/workflows/pipeline.yaml in the learner's progressive repository.
+name: validate-and-deploy
+on:
+  pull_request:
+    paths-ignore: ["**/*.md", "transcripts/**"]
+  push:
+    branches: [main]
+    paths-ignore: ["**/*.md", "transcripts/**"]
+permissions:
+  contents: read
+concurrency:
+  group: pipeline-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22.18.0", cache: npm}
+      - run: bash ci/checks.sh
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: hw06
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      INSTANCE_ID: ${{ vars.INSTANCE_ID }}
+      PUBLIC_HOSTNAME: ${{ vars.PUBLIC_HOSTNAME }}
+      DEPLOY_ROLE: ${{ vars.DEPLOY_ROLE }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.DEPLOY_ROLE }}
+          aws-region: ${{ env.AWS_REGION }}
+      - name: Publish immutable app, traffic and stack images
+        env:
+          BUILD_COMMIT: ${{ github.sha }}
+          REPOSITORY: ${{ github.repository }}
+          REGISTRY_USER: ${{ github.actor }}
+        run: bash ci/publish.sh
+      - name: Deploy frozen stack with SSM
+        run: python deploy/send_deploy.py
+      - name: Wait for exact deployed commit
+        env:
+          BUILD_COMMIT: ${{ github.sha }}
+        run: python deploy/wait_health.py --url "https://$PUBLIC_HOSTNAME/api/health" --commit "$BUILD_COMMIT" --timeout 240

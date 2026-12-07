@@ -1,0 +1,9 @@
+# HW2 independent assessment
+
+This folder is private; never copy control_server.py into the learner repo. From course root start a calibration target: `python assignments/hw02/assessor/control_server.py --port 3901 --db <disposable-file>`. Run `python assignments/hw02/assessor/check_api.py --base http://127.0.0.1:3901`. The correct target must pass; each mutation must expose its named public contract violation before judging a harness.
+
+Use `assess_harness.py --cwd <learner-repo> --command-json '["python","harness/runner.py"]' --output <private-result.json>` (use an argv JSON file/string appropriate to your shell). BASE_URL and CORE_ONLY=1 are provided automatically. For the required container run use argv `["docker","run","--rm","--network","host","-e","BASE_URL","-e","CORE_ONLY","learner-harness"]` on Linux/WSL with host networking enabled. On Docker Desktop use --host 0.0.0.0 and --base-template http://host.docker.internal:{port} only on a trusted local network. Build the learner harness image first. Record duration and separate core/capability verdict output, not just exit code. The built-in matrix covers core, not learner capabilities.
+
+At the checkpoint independently implement TWO capability controls from the frozen learner CAPABILITY.md: a conforming endpoint surface and variants violating the student's actual ordering/state/privacy rules. Use the same frozen JSON replay and review examples. This necessarily depends on the learner's own future specification; do not claim a generic core control validates it. Freeze these controls/hashes before main implementation.
+
+On the learner system independently run core checks; review all additional errors, concurrency and restart persistence, unit-test adequacy, frontend and bounded AWS deploy/teardown. Apply every rubric item with retained evidence. These small controls and API checks are calibrated substitutes, not CMU's grader or a complete proof.

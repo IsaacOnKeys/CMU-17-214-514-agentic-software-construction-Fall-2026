@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.sqlite*
+.env
+.env.*
+!.env.example
+work/
+upstream/
+release-manifest.json
+checkpoint-manifest.json
+local-evidence/
+assessor/private/

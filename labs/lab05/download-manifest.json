@@ -1,0 +1,46 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 5: anti-pattern critique of generated code",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab05.md",
+    "sourceBlob": "aba808f29d1b4daf58b77bfa5e94f1c79a4fbdff",
+    "sha256": "9fed52376954fdb30226b22c973811d6760e28079814cb611f52013e8e71c055"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab05.git",
+    "commit": "3ad93758e799c43c42a310872a80a6dbcca407a2",
+    "shallow": false,
+    "trackedFiles": 24,
+    "files": {
+      ".github/workflows/ci.yml": "6c9f74ef74b60fba1ea96723dd8eb592f5d56053d37d2ede40211f7bacb45d83",
+      ".gitignore": "57aa075d495bfa421f1507ab9cc4d95a28ad96b6ebb9bc104161ec951f77dc2d",
+      "README.md": "2ef8910f475862756a5a3ccbbc5d122010c2b2efd6a07804100b95623ad1cbdd",
+      "SETUP.md": "c3e0e80eeecaa5fd2e72667eada6efe0225f7242634ef1074f3ab870e7a05a27",
+      "SMELLS.md": "fc84b6df13042383e7abd1392d9a8f2ab7349dc8f1356f1913b93094cbe1a646",
+      "package-lock.json": "c74a613cf3ff26c46e2355ef6b925ce75ce551ff247031c287645540be607904",
+      "package.json": "810289943ec5c5642599534d2a722d31571c7d853d25d465b2e36de009fbacbd",
+      "src/availability.ts": "53b978b3d1da2443e689182463b76e8d4ea2b43644dcfedf262915283f313e34",
+      "src/cache/cacheConfig.ts": "978fad3989f079079f452c26ec8b9d99ab210ce6fb5b68b86de5312497decc40",
+      "src/cache/queryCache.ts": "f074d7558d08337a54574bc2fab12c9c9658de1dd7dbb4a6941419d829e01a90",
+      "src/notifications/channel.ts": "21dde8e53d5ec94cd68c5969606ef867eb75188aa8a5d44beada72f41b128d63",
+      "src/notifications/emailChannel.ts": "e9e936d514fe178e584178692915e93b3cd20d86b5c6416f801e4251ee2c67c2",
+      "src/notifications/notifierFactory.ts": "8408c3046f07d4fef3da5941d5d774d960308aaa091673661fdcf66fc3d2aa37",
+      "src/reportGenerator.ts": "b2138dc894a941505b32cce87304957aa840f44e34adc63de830da602e1b6786",
+      "src/reservationManager.ts": "dcf7a5f9e806a25e547fd6d007701610f9041aa81d378e027670bb92e222b865",
+      "src/storage/inMemoryStorageProvider.ts": "cedbb7bbad2782ea6e5cb38b103c35fc8f170e54ee1561c97d88138d5e7deb8e",
+      "src/storage/storageProvider.ts": "362c0d6ed6fe0ab487f9cea71d47f65fe6dfbdb2bd127d933ccd20c934064be8",
+      "src/types.ts": "77f4cf89805c9d2f5aa63f40800f806e15034572cdd6d120fe98ea84958f5b5a",
+      "src/validation.ts": "3bc2c77c88db3a8e391b32da8c83bb0f33cca1fbb82c7efcfc14cdb0497d4fdb",
+      "tests/booking.test.ts": "9771a44e4c1b5871b0d8f96b8c9a5af8650af6d70eb1152dd27cda13c38c1766",
+      "tests/fixtures.ts": "226c740482ec83e6748c52c4deb4bb5c70e9a715438a6ec8d4168b17214f7082",
+      "tests/reporting.test.ts": "6fdf9b440b9ca614ccf74769d984a0c2f6bb7910de41ed0861307502269e44d0",
+      "tests/validation.test.ts": "a03e466e5a9c5f8980093f8ec607fac7df5dc63eac23770ff15dede77ac14926",
+      "tsconfig.json": "0d68235ffba96db246e21d7e91dc32c5238d1d2856ec6ad32b51585a3b89e922"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

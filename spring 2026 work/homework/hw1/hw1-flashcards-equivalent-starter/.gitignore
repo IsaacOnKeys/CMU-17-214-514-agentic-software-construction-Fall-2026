@@ -1,0 +1,11 @@
+# Java
+java/target/
+
+# TypeScript
+typescript/node_modules/
+typescript/dist/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,110 @@
+{
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "labs": [
+    {
+      "number": 1,
+      "title": "Lab 1: course infrastructure and your first supervised task",
+      "handout": "lab01/HANDOUT.md",
+      "starter": "lab01/starter",
+      "starterCommit": "8dbabf35edfd9c73fbd7d16cdf264ed9384c4be1",
+      "trackedFiles": 19
+    },
+    {
+      "number": 2,
+      "title": "Lab 2: testing, testability, and auditing a generated suite",
+      "handout": "lab02/HANDOUT.md",
+      "starter": "lab02/starter",
+      "starterCommit": "69c15896a806b65d534dc427cd756151d35e3fd3",
+      "trackedFiles": 10
+    },
+    {
+      "number": 3,
+      "title": "Lab 3: find the design gap",
+      "handout": "lab03/HANDOUT.md",
+      "starter": "lab03/starter",
+      "starterCommit": "21a33106cf6e6cfbc4ac794bb333f0c97c3099a9",
+      "trackedFiles": 12
+    },
+    {
+      "number": 4,
+      "title": "Lab 4: baby AWS deploy",
+      "handout": "lab04/HANDOUT.md",
+      "starter": "lab04/starter",
+      "starterCommit": "a9d8e58b34f581787caa4faf5269cbc8a7040440",
+      "trackedFiles": 13
+    },
+    {
+      "number": 5,
+      "title": "Lab 5: anti-pattern critique of generated code",
+      "handout": "lab05/HANDOUT.md",
+      "starter": "lab05/starter",
+      "starterCommit": "3ad93758e799c43c42a310872a80a6dbcca407a2",
+      "trackedFiles": 24
+    },
+    {
+      "number": 6,
+      "title": "Lab 6: API contract under pressure",
+      "handout": "lab06/HANDOUT.md",
+      "starter": "lab06/starter",
+      "starterCommit": "25229568fc9ef8e9f1837222dafc1e898f071e0c",
+      "trackedFiles": 15
+    },
+    {
+      "number": 7,
+      "title": "Lab 7: direct a refactor",
+      "handout": "lab07/HANDOUT.md",
+      "starter": "lab07/starter",
+      "starterCommit": "cedea51d1b57b62c6759ce5d1070a52bab642559",
+      "trackedFiles": 32
+    },
+    {
+      "number": 8,
+      "title": "Lab 8: supervise a repo-scale task",
+      "handout": "lab08/HANDOUT.md",
+      "starter": "lab08/starter",
+      "starterCommit": "3a9923df38ead8896a88a34227390cc8cdb3e776",
+      "trackedFiles": 221
+    },
+    {
+      "number": 9,
+      "title": "Lab 9: boundaries, state, and copies",
+      "handout": "lab09/HANDOUT.md",
+      "starter": "lab09/starter",
+      "starterCommit": "70698c4e96463433f9e08f4f5f5980f726adc0f5",
+      "trackedFiles": 228
+    },
+    {
+      "number": 10,
+      "title": "Lab 10: find the race",
+      "handout": "lab10/HANDOUT.md",
+      "starter": "lab10/starter",
+      "starterCommit": "a8dc8f574f0a5c8e154aee5a87b351277497d4a5",
+      "trackedFiles": 22
+    },
+    {
+      "number": 11,
+      "title": "Lab 11: events, replay, and refunds",
+      "handout": "lab11/HANDOUT.md",
+      "starter": "lab11/starter",
+      "starterCommit": "8e4cd2b15a1ac932218e3d658f20dbf387c7013c",
+      "trackedFiles": 45
+    },
+    {
+      "number": 12,
+      "title": "Lab 12: set up a CI gate",
+      "handout": "lab12/HANDOUT.md",
+      "starter": "lab12/starter",
+      "starterCommit": "11515036cf660d6335b6c6b258ebb39830b9a4a8",
+      "trackedFiles": 15
+    },
+    {
+      "number": 13,
+      "title": "Lab 13: security triage",
+      "handout": "lab13/HANDOUT.md",
+      "starter": "lab13/starter",
+      "starterCommit": "1c9f4e38ed4d3b110c2acc50d20ed5a4b170fdc4",
+      "trackedFiles": 22
+    }
+  ]
+}

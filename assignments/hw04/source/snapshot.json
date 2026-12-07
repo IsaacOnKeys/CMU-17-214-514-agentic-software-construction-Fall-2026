@@ -1,0 +1,12 @@
+{
+  "label": "original upstream Jenkins, reconstructed course wrapper",
+  "repository": "https://github.com/jenkinsci/jenkins.git",
+  "tag": "jenkins-2.568.1",
+  "tagObject": "77afd59fac47c55ae0a6fd807609bd21a423142a",
+  "commit": "ce61ddbf36650c15c4567ccd5d5215d43eaea99f",
+  "commitUtc": "2026-07-09T15:35:01Z",
+  "fullReachableHistory": true,
+  "localArchive": "../upstream/jenkins",
+  "license": "Preserve all upstream licenses; no source files were modified in the archive.",
+  "dateDiscrepancy": "Brief historical cutoff and commit are July 9; Jenkins LTS changelog labels release July 8. Use immutable source/document revisions, not a calendar inference."
+}

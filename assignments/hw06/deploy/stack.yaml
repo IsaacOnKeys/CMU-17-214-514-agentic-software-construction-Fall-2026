@@ -1,0 +1,60 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Reconstructed HW6 single-instance baseline. Provision only at approved JIT deployment.
+Parameters:
+  VpcId: {Type: AWS::EC2::VPC::Id}
+  SubnetId: {Type: AWS::EC2::Subnet::Id}
+  InstanceType: {Type: String, Default: t3.small, AllowedValues: [t3.small, t3.medium]}
+  ImageId:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-x86_64
+Resources:
+  InstanceRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement: [{Effect: Allow, Principal: {Service: ec2.amazonaws.com}, Action: "sts:AssumeRole"}]
+      ManagedPolicyArns: [arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore]
+  Profile:
+    Type: AWS::IAM::InstanceProfile
+    Properties: {Roles: [!Ref InstanceRole]}
+  Firewall:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: HTTPS application and ACME HTTP challenge; no inbound SSH
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - {IpProtocol: tcp, FromPort: 80, ToPort: 80, CidrIp: 0.0.0.0/0}
+        - {IpProtocol: tcp, FromPort: 443, ToPort: 443, CidrIp: 0.0.0.0/0}
+  Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref ImageId
+      InstanceType: !Ref InstanceType
+      IamInstanceProfile: !Ref Profile
+      MetadataOptions: {HttpTokens: required, HttpEndpoint: enabled}
+      NetworkInterfaces:
+        - DeviceIndex: "0"
+          AssociatePublicIpAddress: true
+          SubnetId: !Ref SubnetId
+          GroupSet: [!Ref Firewall]
+      BlockDeviceMappings:
+        - DeviceName: /dev/xvda
+          Ebs: {VolumeSize: 24, VolumeType: gp3, Encrypted: true, DeleteOnTermination: true}
+      Tags: [{Key: Project, Value: cmu-selfstudy-hw06}]
+      UserData:
+        Fn::Base64: |
+          #!/bin/bash
+          set -euo pipefail
+          dnf install -y docker
+          systemctl enable --now docker
+          install -d /usr/local/lib/docker/cli-plugins /opt/selfstudy /opt/selfstudy/evidence
+          cd /tmp
+          curl --fail --location --silent --show-error --output docker-compose-linux-x86_64 https://github.com/docker/compose/releases/download/v2.39.2/docker-compose-linux-x86_64
+          printf 'a55a8cd4ef103aac282812554e531aac8df7e914a287ee81e14d695556a22902  docker-compose-linux-x86_64\n' | sha256sum --check -
+          install -m 0755 docker-compose-linux-x86_64 /usr/local/lib/docker/cli-plugins/docker-compose
+          chmod 700 /opt/selfstudy
+Outputs:
+  InstanceId: {Value: !Ref Instance}
+  PublicIp: {Value: !GetAtt Instance.PublicIp}
+  InstanceRoleArn: {Value: !GetAtt InstanceRole.Arn}

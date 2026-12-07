@@ -1,0 +1,41 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 1: course infrastructure and your first supervised task",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab01.md",
+    "sourceBlob": "59078bfa44186d4c3658eabfb064ccb89d99ff50",
+    "sha256": "bb39eca4e0edb0eb89d50146e2c7be06dadacbc5293f55dd7a1c8e5005c04fb8"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab01.git",
+    "commit": "8dbabf35edfd9c73fbd7d16cdf264ed9384c4be1",
+    "shallow": false,
+    "trackedFiles": 19,
+    "files": {
+      ".gitignore": "65427c3e7531875cde391a624d504b86d061103dba028666b37edf154d308f34",
+      "ARCHITECTURE.md": "288d17bd3de5075bf1271525454bc5b7e8abab3b9a06c2f4f2c75a5d35ea71a3",
+      "README.md": "3d372b51e35d06d167b8d884ca7e2fd5b185e7a0fd1f6385eda94e579a1376c9",
+      "SETUP.md": "6d5c6803f72879efba17b98b4f59d6870a5e031da6eb2f082643c142ac66f06e",
+      "TASK.md": "81ff38c432eb338403670e665fe915ab7d44e67d76f692f24b72900aea6ccf99",
+      "changes/agent-attempt.patch": "6760d4efca85b4504155131f18932c500147b56eb2ebe807b92d91c971b885a0",
+      "pom.xml": "5e63baf15e579961d65f463d4fe7a40be6beceecfa461738b9709b535af111da",
+      "src/main/java/edu/cmu/cs214/booking/domain/Booking.java": "bd376ef48d0adca7815f5e76d1e78f02db157cf1e9f9cb9439de23878dc3105d",
+      "src/main/java/edu/cmu/cs214/booking/domain/Room.java": "e540c8e47cd56be5610839f4cc9f53adb2e97c0bc12881d1733a4907dc4e40b4",
+      "src/main/java/edu/cmu/cs214/booking/domain/TimeInterval.java": "edf2ee57bd99bd993e4e00573c46075368d4cfef5df606c30d720184b244e720",
+      "src/main/java/edu/cmu/cs214/booking/domain/User.java": "5f3c1bdedf9f5d34437955c366fb928bba7349642d25e32ab92e01d6a431ebce",
+      "src/main/java/edu/cmu/cs214/booking/domain/WaitlistEntry.java": "b483517731604d738454d156d9580eb4592aae02e93e5777e0b75bcb97771f7d",
+      "src/main/java/edu/cmu/cs214/booking/repo/BookingStore.java": "68d77e64e2d54a1424efc985861f55520bb198d30a18a28be19bd00edaaed730",
+      "src/main/java/edu/cmu/cs214/booking/repo/InMemoryBookingStore.java": "09fa5a2bd4f889e6dc7e5fff27d7c8b9c055d5d66153cd80af84e356730f1815",
+      "src/main/java/edu/cmu/cs214/booking/service/BookingResult.java": "292e569950b531c924eb9665ae1cbcd9fb95e08a5fde93eabe1e621465e2f86e",
+      "src/main/java/edu/cmu/cs214/booking/service/BookingService.java": "5ca0ac06b3d9b48df0db1a1a9dad1b00b303383c50586c03b989021ef62e56f2",
+      "src/test/java/edu/cmu/cs214/booking/domain/TimeIntervalTest.java": "cdf521c3d64aa8a03deedc25bde284dd477dba9761d145f09816f641a981dd71",
+      "src/test/java/edu/cmu/cs214/booking/service/BookingServiceTest.java": "375762d51e7100d60cf7895444343c527f2177ef0cdcce8e3ce5660002434b93",
+      "tools/export-transcripts.sh": "212ec1abf43cf02b28930dc424e9973593c1b124bd2ff380f82f1cb418cea4a3"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

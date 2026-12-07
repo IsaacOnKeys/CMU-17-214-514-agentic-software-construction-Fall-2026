@@ -1,0 +1,5 @@
+# question<TAB>answer
+What is encapsulation?	Hiding implementation details behind a stable interface.
+What is an interface?	A contract describing available operations without committing to an implementation.
+What is cohesion?	How closely the responsibilities of a module belong together.
+What is coupling?	The degree of dependency between modules.

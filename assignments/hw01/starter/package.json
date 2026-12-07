@@ -1,0 +1,16 @@
+{
+  "name": "reconstructed-bad-slack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.18.0"},
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "start": "tsx server/index.ts",
+    "test": "vitest run",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {"express": "5.1.0", "socket.io": "4.8.4", "tsx": "4.20.5"},
+  "devDependencies": {"@types/express": "5.0.3", "@types/node": "22.18.0", "@types/supertest": "6.0.3", "fast-check": "4.3.0", "socket.io-client": "4.8.4", "supertest": "7.1.4", "typescript": "5.9.2", "vitest": "5.1.2"},
+  "overrides": {"ws": "8.23.1"}
+}

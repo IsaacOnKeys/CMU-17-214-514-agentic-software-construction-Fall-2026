@@ -1,0 +1,37 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 6: API contract under pressure",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab06.md",
+    "sourceBlob": "5d384c4b73774e907146ef6d075f966e4dd0ab45",
+    "sha256": "0214456a9827d4d2cfd555c8f4a61d5de80a54f31696992fdadfe1ad2b4d29dd"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab06.git",
+    "commit": "25229568fc9ef8e9f1837222dafc1e898f071e0c",
+    "shallow": false,
+    "trackedFiles": 15,
+    "files": {
+      ".github/workflows/ci.yml": "8d51bba73d7977e813431a03aa047d706c80e57baa1356bb360950b7b52196e7",
+      ".gitignore": "3bd22ed1ae5796cccb16cfaf8b0bd3d85a5203556f7e5b73191a8e20cc1fdd08",
+      "CONTRACT.md": "55604098a011e6cd4f1c478205ca4f7d2905c54985584fed638ea13abde23c88",
+      "README.md": "c33a111bba72e7a6a71580fe5b6fe048c95b908c98ca3ce7083767777bf28a8d",
+      "SETUP.md": "3373342f7798fd47dfd8c09190aacdb2f4e245d3281b728491c59ed15f5c742c",
+      "api/pom.xml": "ea7d43dec59631de11196b52a30156fa079de962849de559f27f2e67edc62f78",
+      "api/src/main/java/edu/cmu/cs214/booking/Booking.java": "7f366380b27b77222fb5566bcce9b739bdffc7480fa160d45fccd1b00d375ee3",
+      "api/src/main/java/edu/cmu/cs214/booking/BookingApi.java": "6e0b0e7f460609d7646da787fde83c7351c11387fdab39f0cbdbc518761b40e1",
+      "api/src/main/java/edu/cmu/cs214/booking/BookingStatus.java": "fdf5ca791e1dc30f6066429abca4241f78704b84d9b4b70ff78d478f6db0f9d6",
+      "api/src/main/java/edu/cmu/cs214/booking/InMemoryBookingService.java": "9cbd0f81e5e98ea77821c3fc48f1fee8b712e525d5e2c2e48cc467c4db7645a8",
+      "api/src/test/java/edu/cmu/cs214/booking/InMemoryBookingServiceTest.java": "acb554568527df2515d1212ad0fc560efd238c783c0040b79a2050574c79cbda",
+      "consumer/pom.xml": "dce35e3bb50bc7e1b93123544e3a2d2378107ab15bd4c8cbb2b357d4cffa0bc8",
+      "consumer/src/main/java/edu/cmu/cs214/frontdesk/FrontDesk.java": "6b9a4990a1d4505ef4e39088d0acfc87e46befe8b5f50e7046dfd8ee24377c95",
+      "consumer/src/test/java/edu/cmu/cs214/frontdesk/FrontDeskTest.java": "c5638e6fad42d394b7e8b58fc77c65aae28732fad83764b686d7b3b9826399ad",
+      "pom.xml": "ce9558257fff1852ac6111454bacd2431bd6515b0c05997acc6a7875d68d2752"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

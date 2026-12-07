@@ -1,0 +1,7 @@
+# Telemetry requirements
+
+Implement structured JSON events in your own system, not generated sample evidence: timestamp (UTC), level, requestId, event, plus fields appropriate to the event. `dm_accepted` includes messageId. `notification_attempt` includes userId, messageIds, stable notificationId, outcome (HTTP status or timeout), duration and attempt/correlation identity. Choose a useful metric, alert and receipt/delivery observation; explain them in your observability ADR. Include metric units, labels/cardinality, sampling interval and alert threshold/window, then test detection and recovery against a real local fault drill.
+
+check_logs.py validates the minimum JSON shape and detects the exact keyed URL/key if NOTIFY_URL is set securely. It cannot certify that all secrets are absent, all requests were logged or a degradation was localized. Feed raw application JSON lines, not Docker's service-prefix wrapper. Preserve private originals and record any extraction/redaction. Never fabricate telemetry or pass scaffold examples as runtime evidence.
+
+Trace one messageId from accepted request through attempts, acknowledgment and service receipt/delivery. Store actual raw operating logs, metric/alert exports, CI/health evidence, capture times and checksums here in the private learner repository only after review. Keep private assessor records outside learner telemetry until the report is frozen.

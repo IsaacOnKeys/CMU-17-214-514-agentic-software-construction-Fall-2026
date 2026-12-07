@@ -1,0 +1,37 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 12: set up a CI gate",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab12.md",
+    "sourceBlob": "d758587e3d27a5c7c8ba655a9d27394edf695236",
+    "sha256": "98f467b0323b2bca8f90b8e175f82efad0c202af008f04b8cd10eb65ac1fc505"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab12.git",
+    "commit": "11515036cf660d6335b6c6b258ebb39830b9a4a8",
+    "shallow": false,
+    "trackedFiles": 15,
+    "files": {
+      ".gitignore": "69bea2494fc0af620537ff762fe7dd3084c729300b4f62b36f5e2692a32ab8f6",
+      "README.md": "87861da81aa3812cbcafc813cfae4e10aecb8c6aa21fa8eb5119ba116c5a632f",
+      "SETUP.md": "afe101edea28f1a09a19894ef07b8629578e37e805b3f0532421588154e3885b",
+      "changes/bad-change.patch": "5fa6a0b3f10217022d71bdd35d1f47ba4129d0ae033e56f1bbf1d8e1a39b98b5",
+      "pyproject.toml": "ec8091a11cb702954fd74853deb653963471e6453e065379db116f1657419f7d",
+      "refunds/__init__.py": "b883d757de14de5d182894f77ee69a627263289627cadc0877edfbc39362be48",
+      "refunds/models.py": "99ac6454991280b34a14aceb153d32ea7b1e85f1c8c440a9ed397a63cd46ea35",
+      "refunds/policy.py": "822847d802889e984ffae6d99057401dfc641b9a78891dc85fe8226c91770b1c",
+      "refunds/service.py": "88b4981c312f1f523e1984a8f53f1da15e2bdcf7a637c9d9e6eb4339db7ac08c",
+      "requirements-dev.txt": "3473f73cb807427a9b8451e82da3894aa440acf7d257af8c6216e05247db777d",
+      "requirements.txt": "cf362256bd79e714e551da5a81d1917dd06725d1ef22eda117e80f48d7aa8802",
+      "tests/conftest.py": "b23bf6c859d2ecde637be3da56daccc6653a88d9131fb177e6f9e3d497646b95",
+      "tests/test_models.py": "4976ca1dcd5f63471d40ae5b35e87375b958c05ac79bc91b5cb0bbabc1d69692",
+      "tests/test_policy.py": "9e345c3405729190ed6b4c240baf9ed8b5c17172b1a20d889aa6ef4506dda687",
+      "tests/test_service.py": "9d970d2916e0a1c3db8228b67590cc62386ec5aa3bc5580796a76ab21198c88c"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

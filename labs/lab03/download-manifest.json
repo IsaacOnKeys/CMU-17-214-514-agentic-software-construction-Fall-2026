@@ -1,0 +1,34 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 3: find the design gap",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab03.md",
+    "sourceBlob": "bc8d64a7beaf0e5bb32c3800e3f46dea818e20a5",
+    "sha256": "431792bdff779e77ddfa741625ee335be0dc1f5666a63fb17a34e45b32b2aaa0"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab03.git",
+    "commit": "21a33106cf6e6cfbc4ac794bb333f0c97c3099a9",
+    "shallow": false,
+    "trackedFiles": 12,
+    "files": {
+      ".github/workflows/ci.yml": "329218c001b8477728adbebe80fcab76e7a015870ff229f5f02edc0c81aaf6ae",
+      ".gitignore": "026aec809f9934e65f03e2a999ad3e3f684ead90391531d594519ac3aaeef3d7",
+      "CRITIQUE.md": "aabcd245a2601541d8a9554bc6cd754184e2ec91653152872798f1b2993b8847",
+      "DESIGN.md": "db128c79759544b8cc655d63b4fe65a8db9d17e273e38f912835a7d7798fa024",
+      "README.md": "0fdce09f1cae2db4b6b7e74cd6f029404db4903bccf3708ad023e4038470153e",
+      "SETUP.md": "0146a07028393bd469c30c73e39c41262298b19c007a529e160f5622cb1da4d8",
+      "pom.xml": "39382b3cc45304ef27e2d91ce2e995106fbf3a0b795a8bcb8d89d5a9a7182254",
+      "src/main/java/edu/cmu/cs214/roomreserve/BookingPolicy.java": "bd23642f9d29e8927d9fcb116031238124d12461d9eec8033cd5efc2fb88e0cf",
+      "src/main/java/edu/cmu/cs214/roomreserve/InMemoryStore.java": "d072644018eb896609603d48034962bdb596dc83066a886cfccbb19401272ba4",
+      "src/main/java/edu/cmu/cs214/roomreserve/RequestHandler.java": "4391743e6347372e18dfcf4df62959f5e00dabb6a405e36db38042247e178cd0",
+      "src/main/java/edu/cmu/cs214/roomreserve/ReservationApp.java": "776f2d35bf6a7dbd3426c2b95266e3250d388ab726b0da0e9353bdba5930a0d1",
+      "src/test/java/edu/cmu/cs214/roomreserve/RequestHandlerTest.java": "a88262f564d6d507c2c3a8dc5d8c7edba31030a7117067571e74094f9c8536d9"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}

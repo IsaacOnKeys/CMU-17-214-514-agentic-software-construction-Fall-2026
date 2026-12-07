@@ -1,0 +1,44 @@
+{
+  "label": "original CMU public lab, unchanged",
+  "checkedAtUtc": "2026-12-07T13:19:48.399364+00:00",
+  "title": "Lab 10: find the race",
+  "courseCommit": "9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b",
+  "handout": {
+    "file": "HANDOUT.md",
+    "url": "https://raw.githubusercontent.com/CMU-17-214/f2026/9b9ae5d56d318e8f6cd9142cf4d781c93cdece5b/labs/lab10.md",
+    "sourceBlob": "374d836d01f6ddd92c5c42eba884686ccbd1fe53",
+    "sha256": "f7abf6ac751ca04e8b754dce48658636a32c3328d4246610cb0f36ca5ba90295"
+  },
+  "starter": {
+    "directory": "starter",
+    "origin": "https://github.com/CMU-17-214/f26-lab10.git",
+    "commit": "a8dc8f574f0a5c8e154aee5a87b351277497d4a5",
+    "shallow": false,
+    "trackedFiles": 22,
+    "files": {
+      ".github/workflows/ci.yml": "27c0108cce78c84989c7b8b42ed9406cd9133986fb08bd1a1bdf241c4e68fd3e",
+      ".gitignore": "3bd22ed1ae5796cccb16cfaf8b0bd3d85a5203556f7e5b73191a8e20cc1fdd08",
+      "RACE.md": "e16acc7953e87b56d62ee5edd190b5d10868c91eb97bfb3c85a9d6b9e42b8754",
+      "README.md": "5545430c87b4a08af1b0ee897d9bbd1bfcc18de982c03846163b7efa4f7e313d",
+      "SETUP.md": "1a9d12f0d605d5742abd8f307422e49c6b78fff436da943e391c7364e6f4220c",
+      "TICKET.md": "128dd904d8be35a76c5f39f20a8401a8ef58ab40ff2e8bc4f31d96b6ed5c94db",
+      "pom.xml": "92bd6f5ff17f90dfed4303820e61538ae6ca4704ec6e37c40e35ecdec10c0ab3",
+      "proposed-fix.diff": "766eabf4ccafca9e9002a5a2690e3d063ed531d618ed566c67530cb01d59b30d",
+      "src/main/java/edu/cmu/cs214/lab10/domain/Booking.java": "82d28d2d0143510c80b7a559b7bdce7d94b4af9af6e47e63305fc1713b1b07c4",
+      "src/main/java/edu/cmu/cs214/lab10/domain/BookingResult.java": "34afee6e498efaaa6bfc8780eb660ea932ff82bf2a92ad57d7bf345d23ae6c71",
+      "src/main/java/edu/cmu/cs214/lab10/domain/BookingStatus.java": "e1c6fdc91b320bd62fff29d7efb406fa87b7089d8427eb3df796fcd5fee71bb6",
+      "src/main/java/edu/cmu/cs214/lab10/domain/Room.java": "eb6d4b0c636cd4a8516bfb36a4206840b822de3e1a9f683e435e7f1b282de824",
+      "src/main/java/edu/cmu/cs214/lab10/harness/PausingStore.java": "5722c6845edb713810ee494b3abf95613e86393a82b54a5c3814300fbf08c790",
+      "src/main/java/edu/cmu/cs214/lab10/harness/StressRunner.java": "588b5c7916ebae88d6f4fd3e4c13041e4e1901a6f8235373fcd22e074afb3db1",
+      "src/main/java/edu/cmu/cs214/lab10/service/BookingLog.java": "25a7bbc0d46e33d61ac734a6d94375cf7e0311532cce7e276d2ad2878980ded0",
+      "src/main/java/edu/cmu/cs214/lab10/service/BookingService.java": "7bcac8e42956a079649772b69d61be17b328c2851ba1bedbd1a9def589aa87bb",
+      "src/main/java/edu/cmu/cs214/lab10/service/BookingStats.java": "c615f0222ad4274c827345affa60599ed32971cdd392275ba931b0d76530ee49",
+      "src/main/java/edu/cmu/cs214/lab10/store/BookingStore.java": "875940d3e60f0b8dd103e0c0de9ecb59a651f83a37d538df2dae886878df2fbb",
+      "src/main/java/edu/cmu/cs214/lab10/store/InMemoryBookingStore.java": "b00e108924a1da52c852145db2903ea53e35622dcf715977eb37bc86f08f3b2f",
+      "src/test/java/edu/cmu/cs214/lab10/domain/BookingTest.java": "381feb95f2998c60b281b2b57d4c8a20d213d2c846b1939dd48c35d5cf5a15ee",
+      "src/test/java/edu/cmu/cs214/lab10/harness/RaceTest.java": "0c3c280d1a7a01048491ebf991536e4b48168a2cbda7b84e8eeecbd3d95c198a",
+      "src/test/java/edu/cmu/cs214/lab10/service/BookingServiceTest.java": "ee2dcc81c60db8862161ffc25ed84d0dbc69d9ab6864e585ce5554ee14865f97"
+    }
+  },
+  "validation": "Download integrity and pristine Git status only; no starter tests, staged defects, patches, or demonstrations executed."
+}
